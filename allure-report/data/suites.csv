@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"搜索并校验页面中包含关键字","8755","test_baidu_search[Selenium]","TestCase","Wed Aug 20 07:42:34 UTC 2025","passed","Wed Aug 20 07:42:42 UTC 2025","","test_search","",""
+"搜索并校验页面中包含关键字","79330","test_baidu_search[pytest]","TestCase","Wed Aug 20 07:42:42 UTC 2025","passed","Wed Aug 20 07:44:02 UTC 2025","","test_search","",""
+"搜索并校验页面中包含关键字","3001","test_baidu_search[POM]","TestCase","Wed Aug 20 07:44:02 UTC 2025","passed","Wed Aug 20 07:44:05 UTC 2025","","test_search","",""

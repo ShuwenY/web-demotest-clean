@@ -1,0 +1,2 @@
+search_input: [id, chat-textarea]
+search_button: [id, chat-submit-button]
