@@ -27,3 +27,5 @@ def test_baidu_search(drivers, keyword):
 
     # 断言页面中包含关键词
     assert keyword.lower() in drivers.page_source.lower()
+
+

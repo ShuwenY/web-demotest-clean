@@ -29,7 +29,7 @@ def drivers(request):
         chrome_options.add_argument(f"--user-data-dir={user_data_dir}")
 
         # 无头模式 + 禁用 GPU + 沙箱
-        chrome_options.add_argument("--headless=new")
+        # chrome_options.add_argument("--headless=new")
         chrome_options.add_argument("--no-sandbox")
         chrome_options.add_argument("--disable-dev-shm-usage")
         chrome_options.add_argument("--disable-gpu")
@@ -37,7 +37,7 @@ def drivers(request):
         chrome_options.add_argument("--window-size=1920,1080")
 
         # 无痕模式
-        chrome_options.add_argument("--incognito")
+        # chrome_options.add_argument("--incognito")
 
         try:
             driver = webdriver.Chrome(
